@@ -79,7 +79,10 @@
    "brand": {
     "logo": "https://raw.githubusercontent.com/Kmm110/amlak-tehranland-data/main/brand/logo.png?v=1795947805207",
     "bg": "#121110",
-    "accent": "#d4ad45"
+    "accent": "#d4ad45",
+    "card": 0.16,
+    "bright": true,
+    "logoSize": 64
    }
   }
  },
