@@ -46,9 +46,9 @@
    "privateRepo": "Kmm110/amlak-tehranland",
    "tier": "platinum",
    "active": true,
-   "trial": true,
-   "plan": "trial",
-   "expires": "2026-12-05T06:19:43.238Z",
+   "trial": false,
+   "plan": "m1",
+   "expires": "2027-01-06T13:47:35.532Z",
    "created": "2026-11-28T06:19:39.952Z",
    "bossId": "lbBsv8oPQetp",
    "searches": [
@@ -66,6 +66,13 @@
     }
    ],
    "history": [
+    {
+     "at": "2026-12-07T13:47:35.533Z",
+     "plan": "m1",
+     "days": 30,
+     "tier": "platinum",
+     "price": 20000000
+    },
     {
      "at": "2026-11-28T06:19:39.952Z",
      "plan": "trial",
