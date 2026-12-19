@@ -89,7 +89,13 @@
     "accent": "#d4ad45",
     "card": 0.16,
     "bright": true,
-    "logoSize": 64
+    "logoSize": 64,
+    "panel": {
+     "bg": "#f8f4ea",
+     "accent": "#9f8234",
+     "card": 0.06,
+     "bright": false
+    }
    }
   }
  },
